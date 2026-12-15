@@ -1,0 +1,42 @@
+# Environment & secrets
+.env
+**/.env
+.env.*
+!.env.example
+creds
+*.pem
+*.key
+*.p8
+
+# Raw datasets (too large for GitHub)
+data/
+*.csv
+
+# Logs
+logs/
+**/logs/
+*.log
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# dbt artifacts & local state
+zomato/target/
+zomato/dbt_packages/
+zomato/logs/
+zomato/.user.yml
+
+# Local cache & temporary files
+*.parquet
+airflow/dags/zomata_
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
